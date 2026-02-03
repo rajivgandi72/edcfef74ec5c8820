@@ -1,0 +1,347 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1436
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.63,0:00:03.30,Default,,0,0,0,,[theme music]
+Dialogue: 0,0:00:15.47,0:00:17.39,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:00:17.43,0:00:20.18,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:00:47.34,0:00:50.43,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:00:55.89,0:00:57.98,Default,,0,0,0,,[thunder rumbling]
+Dialogue: 0,0:01:01.69,0:01:04.15,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:01:12.95,0:01:15.24,Default,,0,0,0,,[siren wailing]
+Dialogue: 0,0:01:31.72,0:01:33.93,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:01:33.97,0:01:35.72,Default,,0,0,0,,How we doing for time?
+Dialogue: 0,0:01:35.76,0:01:37.89,Default,,0,0,0,,Bullock's meeting us
+Dialogue: 0,0:01:37.93,0:01:40.14,Default,,0,0,0,,We'll be there with time
+Dialogue: 0,0:01:40.18,0:01:42.31,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:01:47.82,0:01:51.24,Default,,0,0,0,,Sorry. I've never worked
+Dialogue: 0,0:01:51.28,0:01:52.82,Default,,0,0,0,,It ought to be a hot one.
+Dialogue: 0,0:01:52.86,0:01:55.95,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:01:58.70,0:02:00.95,Default,,0,0,0,,(Wilkes)
+Dialogue: 0,0:02:02.71,0:02:04.00,Default,,0,0,0,,[tires screech]
+Dialogue: 0,0:02:06.84,0:02:08.13,Default,,0,0,0,,Where's Bullock?
+Dialogue: 0,0:02:08.17,0:02:10.26,Default,,0,0,0,,I don't know.
+Dialogue: 0,0:02:10.30,0:02:12.55,Default,,0,0,0,,But we're in deep trouble.
+Dialogue: 0,0:02:12.59,0:02:14.26,Default,,0,0,0,,We've got to find Bullock.
+Dialogue: 0,0:02:14.30,0:02:15.64,Default,,0,0,0,,[man groans]
+Dialogue: 0,0:02:21.06,0:02:22.23,Default,,0,0,0,,Detective Bullock!
+Dialogue: 0,0:02:22.27,0:02:24.69,Default,,0,0,0,,- Are you alright?
+Dialogue: 0,0:02:24.73,0:02:26.73,Default,,0,0,0,,Do you realize what this means?
+Dialogue: 0,0:02:26.77,0:02:28.15,Default,,0,0,0,,Why didn't you wait for us?
+Dialogue: 0,0:02:28.19,0:02:30.07,Default,,0,0,0,,[glass shatters]
+Dialogue: 0,0:02:33.78,0:02:36.83,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:02:40.33,0:02:43.79,Default,,0,0,0,,- Let's go!
+Dialogue: 0,0:02:43.83,0:02:46.21,Default,,0,0,0,,Wilkes, go after those two.
+Dialogue: 0,0:02:46.25,0:02:47.96,Default,,0,0,0,,I'll check out the warehouse.
+Dialogue: 0,0:02:50.55,0:02:52.47,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:02:53.67,0:02:54.67,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:02:54.72,0:02:56.81,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:02:59.01,0:03:01.18,Default,,0,0,0,,Batman!
+Dialogue: 0,0:03:01.22,0:03:02.47,Default,,0,0,0,,[groans]
+Dialogue: 0,0:03:05.10,0:03:06.43,Default,,0,0,0,,When I'm done with you clowns
+Dialogue: 0,0:03:06.48,0:03:08.77,Default,,0,0,0,,you won't qualify
+Dialogue: 0,0:03:08.81,0:03:11.90,Default,,0,0,0,,The department works months
+Dialogue: 0,0:03:11.94,0:03:14.32,Default,,0,0,0,,We lay out two million in cash
+Dialogue: 0,0:03:14.36,0:03:16.03,Default,,0,0,0,,And in five stinking minutes
+Dialogue: 0,0:03:16.07,0:03:18.11,Default,,0,0,0,,you idiots blow it!
+Dialogue: 0,0:03:18.16,0:03:21.33,Default,,0,0,0,,- Hey, I didn't blow anything.
+Dialogue: 0,0:03:23.29,0:03:26.25,Default,,0,0,0,,'Or maybe what we've got here
+Dialogue: 0,0:03:26.29,0:03:30.13,Default,,0,0,0,,- That's uncalled for.
+Dialogue: 0,0:03:30.17,0:03:31.50,Default,,0,0,0,,(Bullock)
+Dialogue: 0,0:03:31.55,0:03:33.18,Default,,0,0,0,,Hey, I'll tell you
+Dialogue: 0,0:03:33.21,0:03:35.42,Default,,0,0,0,,Batman!
+Dialogue: 0,0:03:35.47,0:03:37.14,Default,,0,0,0,,You saw the Batman too?
+Dialogue: 0,0:03:37.18,0:03:39.64,Default,,0,0,0,,Come on, Harvey,
+Dialogue: 0,0:03:39.68,0:03:41.68,Default,,0,0,0,,Then whose fault is it, officer?
+Dialogue: 0,0:03:41.72,0:03:44.76,Default,,0,0,0,,I don't know, but I'm sure
+Dialogue: 0,0:03:44.81,0:03:47.10,Default,,0,0,0,,Either you start coming up
+Dialogue: 0,0:03:47.14,0:03:49.18,Default,,0,0,0,,or hand over your badges.
+Dialogue: 0,0:03:49.23,0:03:51.61,Default,,0,0,0,,I'm telling you, lieutenant,
+Dialogue: 0,0:03:51.65,0:03:54.36,Default,,0,0,0,,Montoya and Wilkes were late,
+Dialogue: 0,0:03:54.40,0:03:57.74,Default,,0,0,0,,{\i1}Que cara. {\i0} We weren't late!
+Dialogue: 0,0:03:57.78,0:03:59.57,Default,,0,0,0,,You had your chance.
+Dialogue: 0,0:03:59.61,0:04:01.91,Default,,0,0,0,,Alright, Bullock,
+Dialogue: 0,0:04:01.95,0:04:04.12,Default,,0,0,0,,Like I said,
+Dialogue: 0,0:04:05.87,0:04:07.83,Default,,0,0,0,,{\i1}(Bullock){\i0}
+Dialogue: 0,0:04:07.87,0:04:11.17,Default,,0,0,0,,{\i1}when I saw that blasted Batman{\i0}
+Dialogue: 0,0:04:11.21,0:04:13.46,Default,,0,0,0,,{\i1}I couldn't wait{\i0}
+Dialogue: 0,0:04:13.50,0:04:16.67,Default,,0,0,0,,{\i1}I was afraid he'd screw up{\i0}
+Dialogue: 0,0:04:16.72,0:04:19.77,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:04:33.44,0:04:36.53,Default,,0,0,0,,[driller whirring]
+Dialogue: 0,0:04:50.54,0:04:51.83,Default,,0,0,0,,Got it.
+Dialogue: 0,0:04:55.46,0:04:58.63,Default,,0,0,0,,The boss was right.
+Dialogue: 0,0:04:58.67,0:05:01.76,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:05:05.26,0:05:06.84,Default,,0,0,0,,{\i1}(Bullock){\i0}
+Dialogue: 0,0:05:06.89,0:05:09.02,Default,,0,0,0,,{\i1}when this loud noise{\i0}
+Dialogue: 0,0:05:09.06,0:05:11.73,Default,,0,0,0,,[clattering]
+Dialogue: 0,0:05:11.77,0:05:13.65,Default,,0,0,0,,{\i1}Must have been Batman. {\i0}
+Dialogue: 0,0:05:13.69,0:05:15.19,Default,,0,0,0,,What was that?
+Dialogue: 0,0:05:16.69,0:05:18.78,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:05:22.11,0:05:23.82,Default,,0,0,0,,[rustling]
+Dialogue: 0,0:05:29.58,0:05:33.08,Default,,0,0,0,,Freeze, maggots!
+Dialogue: 0,0:05:33.13,0:05:36.68,Default,,0,0,0,,- Jeez!
+Dialogue: 0,0:05:41.47,0:05:43.14,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:05:48.85,0:05:51.56,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:05:52.89,0:05:54.89,Default,,0,0,0,,[crackling]
+Dialogue: 0,0:05:57.69,0:05:59.78,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:03.07,0:06:06.12,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:06:07.28,0:06:09.03,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:11.66,0:06:13.12,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:06:14.96,0:06:17.42,Default,,0,0,0,,[fire crackling]
+Dialogue: 0,0:06:23.38,0:06:25.47,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:27.26,0:06:29.30,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:06:29.35,0:06:30.39,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:06:33.43,0:06:35.89,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:06:40.78,0:06:43.41,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:06:43.44,0:06:45.07,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:06:45.11,0:06:47.53,Default,,0,0,0,,Fry, copper! Aah!
+Dialogue: 0,0:06:47.57,0:06:49.28,Default,,0,0,0,,crash
+Dialogue: 0,0:06:50.54,0:06:53.34,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:07:03.38,0:07:05.92,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:07:13.60,0:07:15.02,Default,,0,0,0,,{\i1}(Bullock){\i0}
+Dialogue: 0,0:07:15.06,0:07:16.90,Default,,0,0,0,,{\i1}I had everything{\i0}
+Dialogue: 0,0:07:16.94,0:07:19.53,Default,,0,0,0,,{\i1}And then Batman showed up{\i0}
+Dialogue: 0,0:07:20.36,0:07:23.24,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:07:23.28,0:07:24.61,Default,,0,0,0,,[coughing]
+Dialogue: 0,0:07:25.65,0:07:26.94,Default,,0,0,0,,bang
+Dialogue: 0,0:07:32.74,0:07:36.41,Default,,0,0,0,,{\i1}Lucky I was there{\i0}
+Dialogue: 0,0:07:39.54,0:07:42.54,Default,,0,0,0,,It took my last bit of strength
+Dialogue: 0,0:07:42.59,0:07:44.55,Default,,0,0,0,,So you went in
+Dialogue: 0,0:07:44.59,0:07:46.18,Default,,0,0,0,,I told you. They were late.
+Dialogue: 0,0:07:46.22,0:07:48.18,Default,,0,0,0,,Were you trying to beat them
+Dialogue: 0,0:07:48.22,0:07:50.14,Default,,0,0,0,,or beat them to the cash?
+Dialogue: 0,0:07:50.18,0:07:51.31,Default,,0,0,0,,Ease up, lieutenant.
+Dialogue: 0,0:07:51.35,0:07:53.52,Default,,0,0,0,,No. You back off,
+Dialogue: 0,0:07:53.56,0:07:55.69,Default,,0,0,0,,Gordon,
+Dialogue: 0,0:07:55.73,0:07:57.44,Default,,0,0,0,,so pipe down or get out!
+Dialogue: 0,0:07:57.48,0:07:59.86,Default,,0,0,0,,He knows they were
+Dialogue: 0,0:07:59.90,0:08:02.57,Default,,0,0,0,,'Bullock, I demand to know
+Dialogue: 0,0:08:02.61,0:08:05.07,Default,,0,0,0,,'you didn't wait
+Dialogue: 0,0:08:05.11,0:08:07.53,Default,,0,0,0,,- Bullock!
+Dialogue: 0,0:08:07.57,0:08:09.49,Default,,0,0,0,,Why don't you ask them
+Dialogue: 0,0:08:09.53,0:08:11.12,Default,,0,0,0,,But we weren't late, detective.
+Dialogue: 0,0:08:11.16,0:08:14.46,Default,,0,0,0,,Alright, let's hear
+Dialogue: 0,0:08:14.49,0:08:17.70,Default,,0,0,0,,Maybe he knows who's to blame
+Dialogue: 0,0:08:18.67,0:08:21.17,Default,,0,0,0,,[sighs]
+Dialogue: 0,0:08:21.21,0:08:23.84,Default,,0,0,0,,like Officer Montoya said
+Dialogue: 0,0:08:23.88,0:08:25.42,Default,,0,0,0,,we weren't late.
+Dialogue: 0,0:08:25.46,0:08:28.17,Default,,0,0,0,,When we arrived,
+Dialogue: 0,0:08:28.22,0:08:30.51,Default,,0,0,0,,Then the two suspects
+Dialogue: 0,0:08:30.55,0:08:32.80,Default,,0,0,0,,{\i1}I pursued them while{\i0}
+Dialogue: 0,0:08:32.85,0:08:34.56,Default,,0,0,0,,{\i1}went into the warehouse. {\i0}
+Dialogue: 0,0:08:35.97,0:08:37.22,Default,,0,0,0,,{\i1}When I looked into the alley... {\i0}
+Dialogue: 0,0:08:38.48,0:08:41.36,Default,,0,0,0,,<i\N...the suspects{\i0}
+Dialogue: 0,0:08:47.44,0:08:48.65,Default,,0,0,0,,[metal clanks]
+Dialogue: 0,0:08:52.37,0:08:53.91,Default,,0,0,0,,[engine rumbling]
+Dialogue: 0,0:08:56.04,0:08:58.38,Default,,0,0,0,,[engine revving]
+Dialogue: 0,0:08:58.41,0:09:00.91,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:09:02.58,0:09:04.67,Default,,0,0,0,,{\i1}I thought I'd bought it. {\i0}
+Dialogue: 0,0:09:06.92,0:09:09.26,Default,,0,0,0,,{\i1}Then he came flying{\i0}
+Dialogue: 0,0:09:09.30,0:09:12.55,Default,,0,0,0,,{\i1}I'd heard of him, {\i0}
+Dialogue: 0,0:09:12.59,0:09:14.72,Default,,0,0,0,,{\i1}It was incredible, {\i0}
+Dialogue: 0,0:09:14.76,0:09:16.47,Default,,0,0,0,,{\i1}threw out his hand, {\i0}
+Dialogue: 0,0:09:16.52,0:09:17.81,Default,,0,0,0,,{\i1}from his finger tips. {\i0}
+Dialogue: 0,0:09:20.44,0:09:23.53,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:09:26.48,0:09:27.81,Default,,0,0,0,,crash
+Dialogue: 0,0:09:27.86,0:09:30.03,Default,,0,0,0,,{\i1}Then he pointed his fingers... {\i0}
+Dialogue: 0,0:09:30.40,0:09:32.11,Default,,0,0,0,,bang
+Dialogue: 0,0:09:32.16,0:09:35.46,Default,,0,0,0,,<i\N...and some kind of ray{\i0}
+Dialogue: 0,0:09:35.49,0:09:37.03,Default,,0,0,0,,[electricity crackling]
+Dialogue: 0,0:09:37.08,0:09:38.62,Default,,0,0,0,,{\i1}It blew the door open. {\i0}
+Dialogue: 0,0:09:38.66,0:09:40.70,Default,,0,0,0,,{\i1}One of the suspects{\i0}
+Dialogue: 0,0:09:40.75,0:09:43.38,Default,,0,0,0,,{\i1}The other one must have escaped{\i0}
+Dialogue: 0,0:09:44.79,0:09:46.38,Default,,0,0,0,,{\i1}The guy tried to bolt{\i0}
+Dialogue: 0,0:09:46.42,0:09:48.34,Default,,0,0,0,,{\i1}and the Batman{\i0}
+Dialogue: 0,0:09:48.38,0:09:50.34,Default,,0,0,0,,{\i1}Wham! He dropped!{\i0}
+Dialogue: 0,0:09:50.38,0:09:51.92,Default,,0,0,0,,{\i1}It was unbelievable!{\i0}
+Dialogue: 0,0:09:51.97,0:09:54.14,Default,,0,0,0,,{\i1}Batman's on the{\i0}
+Dialogue: 0,0:09:54.18,0:09:56.43,Default,,0,0,0,,{\i1}Then the Batman{\i0}
+Dialogue: 0,0:09:58.89,0:10:01.68,Default,,0,0,0,,What did he say?
+Dialogue: 0,0:10:01.73,0:10:03.40,Default,,0,0,0,,I, I couldn't hear.
+Dialogue: 0,0:10:03.44,0:10:05.15,Default,,0,0,0,,But the guy looked plenty scared
+Dialogue: 0,0:10:05.19,0:10:08.07,Default,,0,0,0,,and blurted out,
+Dialogue: 0,0:10:08.11,0:10:10.40,Default,,0,0,0,,- Doc who?
+Dialogue: 0,0:10:10.44,0:10:13.48,Default,,0,0,0,,He, He just said, "Doc. "
+Dialogue: 0,0:10:13.53,0:10:15.91,Default,,0,0,0,,We're interrogating
+Dialogue: 0,0:10:15.95,0:10:18.37,Default,,0,0,0,,but it doesn't look
+Dialogue: 0,0:10:18.41,0:10:20.83,Default,,0,0,0,,Well, I think the rookie's
+Dialogue: 0,0:10:20.87,0:10:23.42,Default,,0,0,0,,Take it easy!
+Dialogue: 0,0:10:23.46,0:10:25.34,Default,,0,0,0,,How touching.
+Dialogue: 0,0:10:25.38,0:10:27.97,Default,,0,0,0,,I hope you're as good
+Dialogue: 0,0:10:28.00,0:10:30.84,Default,,0,0,0,,...since the detective here
+Dialogue: 0,0:10:30.88,0:10:33.76,Default,,0,0,0,,Wait a minute.
+Dialogue: 0,0:10:33.80,0:10:37.26,Default,,0,0,0,,'There's obviously
+Dialogue: 0,0:10:37.30,0:10:39.89,Default,,0,0,0,,'But my officers are not liars. '
+Dialogue: 0,0:10:39.93,0:10:42.52,Default,,0,0,0,,(Hackle)
+Dialogue: 0,0:10:42.56,0:10:44.85,Default,,0,0,0,,Why don't you reserve judgment
+Dialogue: 0,0:10:44.89,0:10:47.18,Default,,0,0,0,,what Officer Montoya has to say.
+Dialogue: 0,0:10:47.23,0:10:50.19,Default,,0,0,0,,Alright,
+Dialogue: 0,0:10:50.23,0:10:53.44,Default,,0,0,0,,Like I said before,
+Dialogue: 0,0:10:53.49,0:10:55.62,Default,,0,0,0,,Bullock was down.
+Dialogue: 0,0:10:55.66,0:10:58.50,Default,,0,0,0,,{\i1}He said there were still{\i0}
+Dialogue: 0,0:10:58.53,0:11:01.37,Default,,0,0,0,,[fire crackling]
+Dialogue: 0,0:11:07.33,0:11:09.21,Default,,0,0,0,,(male #1)
+Dialogue: 0,0:11:09.25,0:11:12.59,Default,,0,0,0,,{\i1}(Montoya){\i0}
+Dialogue: 0,0:11:13.51,0:11:15.80,Default,,0,0,0,,Freeze! Police!
+Dialogue: 0,0:11:16.97,0:11:20.06,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:11:23.39,0:11:25.98,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:11:29.15,0:11:30.23,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:11:35.49,0:11:37.45,Default,,0,0,0,,Get her.
+Dialogue: 0,0:11:37.49,0:11:39.49,Default,,0,0,0,,My pleasure.
+Dialogue: 0,0:11:39.53,0:11:41.41,Default,,0,0,0,,[drill whirring]
+Dialogue: 0,0:11:41.45,0:11:42.83,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:11:42.87,0:11:44.08,Default,,0,0,0,,swish
+Dialogue: 0,0:11:50.96,0:11:53.17,Default,,0,0,0,,{\i1}I guess Batman must have{\i0}
+Dialogue: 0,0:11:53.21,0:11:56.00,Default,,0,0,0,,{\i1}after Detective Bullock{\i0}
+Dialogue: 0,0:11:57.59,0:11:59.68,Default,,0,0,0,,{\i1}Because he was in rare form. {\i0}
+Dialogue: 0,0:11:59.72,0:12:02.22,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:03.64,0:12:05.39,Default,,0,0,0,,Behind you!
+Dialogue: 0,0:12:05.43,0:12:07.35,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:09.19,0:12:11.36,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:12:11.40,0:12:13.69,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:12:15.28,0:12:16.82,Default,,0,0,0,,{\i1}I was just about to cuff them{\i0}
+Dialogue: 0,0:12:16.86,0:12:19.78,Default,,0,0,0,,{\i1}when the whole place started{\i0}
+Dialogue: 0,0:12:19.82,0:12:21.16,Default,,0,0,0,,{\i1}Before I knew what happened{\i0}
+Dialogue: 0,0:12:21.20,0:12:23.08,Default,,0,0,0,,{\i1}Batman pushed me{\i0}
+Dialogue: 0,0:12:23.12,0:12:25.62,Default,,0,0,0,,[thudding]
+Dialogue: 0,0:12:28.71,0:12:31.05,Default,,0,0,0,,{\i1}He was buried alive. {\i0}
+Dialogue: 0,0:12:36.67,0:12:38.17,Default,,0,0,0,,There was nothing I could do.
+Dialogue: 0,0:12:38.22,0:12:40.10,Default,,0,0,0,,Poor Batman.
+Dialogue: 0,0:12:40.13,0:12:41.30,Default,,0,0,0,,But don't feel too bad.
+Dialogue: 0,0:12:41.34,0:12:43.18,Default,,0,0,0,,One of you
+Dialogue: 0,0:12:43.22,0:12:46.97,Default,,0,0,0,,What we've got here is
+Dialogue: 0,0:12:47.02,0:12:48.65,Default,,0,0,0,,I'm telling you, they were late!
+Dialogue: 0,0:12:48.69,0:12:50.82,Default,,0,0,0,,Commissioner,
+Dialogue: 0,0:12:50.85,0:12:52.06,Default,,0,0,0,,Bullock went in early.
+Dialogue: 0,0:12:52.11,0:12:53.65,Default,,0,0,0,,So you're accusing the detective
+Dialogue: 0,0:12:53.69,0:12:55.44,Default,,0,0,0,,of trying to hog the collar?
+Dialogue: 0,0:12:55.48,0:12:58.07,Default,,0,0,0,,He may have had good reason
+Dialogue: 0,0:12:58.11,0:12:59.61,Default,,0,0,0,,But we were not late.
+Dialogue: 0,0:12:59.65,0:13:02.24,Default,,0,0,0,,So it's my word against theirs.
+Dialogue: 0,0:13:02.28,0:13:04.12,Default,,0,0,0,,Now what, commissioner?
+Dialogue: 0,0:13:04.16,0:13:07.16,Default,,0,0,0,,You're all suspended
+Dialogue: 0,0:13:07.20,0:13:08.45,Default,,0,0,0,,Suspended?
+Dialogue: 0,0:13:08.50,0:13:09.75,Default,,0,0,0,,Hey, you can't...
+Dialogue: 0,0:13:09.79,0:13:11.17,Default,,0,0,0,,But, no, I...
+Dialogue: 0,0:13:11.21,0:13:13.92,Default,,0,0,0,,I'll take your badges
+Dialogue: 0,0:13:15.09,0:13:18.18,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:13:28.68,0:13:30.43,Default,,0,0,0,,You too, officer.
+Dialogue: 0,0:13:30.48,0:13:33.57,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:13:56.29,0:14:00.09,Default,,0,0,0,,[whispering]
+Dialogue: 0,0:14:00.13,0:14:01.42,Default,,0,0,0,,Dock!
+Dialogue: 0,0:14:08.26,0:14:11.35,Default,,0,0,0,,Dock. Gotham Harbor! The dock!
+Dialogue: 0,0:14:11.39,0:14:12.93,Default,,0,0,0,,I'd better tell...
+Dialogue: 0,0:14:12.98,0:14:14.52,Default,,0,0,0,,No.
+Dialogue: 0,0:14:14.56,0:14:16.60,Default,,0,0,0,,[train chugging]
+Dialogue: 0,0:14:20.44,0:14:23.53,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:14:39.71,0:14:41.80,Default,,0,0,0,,Hathcock. Yes!
+Dialogue: 0,0:14:43.26,0:14:45.81,Default,,0,0,0,,Now it all comes together.
+Dialogue: 0,0:14:45.84,0:14:48.84,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:15:06.57,0:15:08.91,Default,,0,0,0,,[keys jingle]
+Dialogue: 0,0:15:10.49,0:15:12.58,Default,,0,0,0,,[doorknob rattles]
+Dialogue: 0,0:15:16.92,0:15:20.01,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:15:26.47,0:15:28.10,Default,,0,0,0,,I wonder
+Dialogue: 0,0:15:28.14,0:15:29.98,Default,,0,0,0,,with pointy-ears up there?
+Dialogue: 0,0:15:30.01,0:15:32.05,Default,,0,0,0,,Well, he's already
+Dialogue: 0,0:15:32.10,0:15:33.98,Default,,0,0,0,,How about we skewer him? Huh?
+Dialogue: 0,0:15:34.02,0:15:35.23,Default,,0,0,0,,Nah.
+Dialogue: 0,0:15:35.27,0:15:36.44,Default,,0,0,0,,The boss figures he's worth
+Dialogue: 0,0:15:36.48,0:15:37.90,Default,,0,0,0,,more in one piece.
+Dialogue: 0,0:15:37.94,0:15:39.48,Default,,0,0,0,,(Batman)
+Dialogue: 0,0:15:39.52,0:15:42.19,Default,,0,0,0,,Is he gonna keep me
+Dialogue: 0,0:15:42.23,0:15:44.11,Default,,0,0,0,,[laughing]
+Dialogue: 0,0:15:44.15,0:15:45.28,Default,,0,0,0,,Keep your cape on.
+Dialogue: 0,0:15:45.32,0:15:47.11,Default,,0,0,0,,He's right up there.
+Dialogue: 0,0:15:48.03,0:15:51.24,Default,,0,0,0,,That's all I wanted to know.
+Dialogue: 0,0:15:53.24,0:15:55.99,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:15:57.75,0:15:58.88,Default,,0,0,0,,[groans]
+Dialogue: 0,0:16:01.71,0:16:03.04,Default,,0,0,0,,[groans]
+Dialogue: 0,0:16:03.09,0:16:03.88,Default,,0,0,0,,Argh!
+Dialogue: 0,0:16:03.92,0:16:05.21,Default,,0,0,0,,bam
+Dialogue: 0,0:16:09.72,0:16:11.31,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:16:11.35,0:16:12.73,Default,,0,0,0,,thud
+Dialogue: 0,0:16:12.76,0:16:14.68,Default,,0,0,0,,splash
+Dialogue: 0,0:16:20.10,0:16:21.85,Default,,0,0,0,,[screams]
+Dialogue: 0,0:16:21.90,0:16:24.90,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:16:25.74,0:16:28.83,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:16:34.08,0:16:35.33,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:16:39.42,0:16:40.71,Default,,0,0,0,,I thought you were...
+Dialogue: 0,0:16:40.75,0:16:43.09,Default,,0,0,0,,Not while there's
+Dialogue: 0,0:16:44.42,0:16:47.47,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:16:51.80,0:16:52.97,Default,,0,0,0,,Come on!
+Dialogue: 0,0:16:53.01,0:16:56.05,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:17:08.95,0:17:10.37,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:17:10.40,0:17:12.44,Default,,0,0,0,,[groans]
+Dialogue: 0,0:17:15.37,0:17:16.54,Default,,0,0,0,,bam
+Dialogue: 0,0:17:18.91,0:17:20.66,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:17:24.88,0:17:27.92,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:29.63,0:17:32.63,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:17:32.68,0:17:33.93,Default,,0,0,0,,splash
+Dialogue: 0,0:17:34.80,0:17:36.05,Default,,0,0,0,,splash
+Dialogue: 0,0:17:36.68,0:17:38.77,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:17:41.81,0:17:43.19,Default,,0,0,0,,bang
+Dialogue: 0,0:17:43.23,0:17:45.40,Default,,0,0,0,,(male #2)
+Dialogue: 0,0:17:45.44,0:17:47.90,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:17:51.53,0:17:52.95,Default,,0,0,0,,Oh, boy!
+Dialogue: 0,0:17:55.16,0:17:56.41,Default,,0,0,0,,Are you alright?
+Dialogue: 0,0:17:56.45,0:17:58.16,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:17:59.33,0:18:00.58,Default,,0,0,0,,Dandy.
+Dialogue: 0,0:18:00.62,0:18:02.21,Default,,0,0,0,,Then don't go away.
+Dialogue: 0,0:18:02.87,0:18:04.00,Default,,0,0,0,,Count on it.
+Dialogue: 0,0:18:04.63,0:18:07.34,Default,,0,0,0,,[gunshots]
+Dialogue: 0,0:18:09.01,0:18:12.06,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:18:24.52,0:18:26.61,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:18:26.65,0:18:28.07,Default,,0,0,0,,Aah!
+Dialogue: 0,0:18:28.11,0:18:31.20,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:18:48.09,0:18:49.38,Default,,0,0,0,,What?
+Dialogue: 0,0:18:55.51,0:18:58.72,Default,,0,0,0,,[all screaming]
+Dialogue: 0,0:19:00.18,0:19:01.47,Default,,0,0,0,,splash
+Dialogue: 0,0:19:02.77,0:19:05.65,Default,,0,0,0,,Whoa, whoa, whoa. Whoa!
+Dialogue: 0,0:19:05.69,0:19:07.78,Default,,0,0,0,,splash
+Dialogue: 0,0:19:07.81,0:19:09.98,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:19:12.74,0:19:14.49,Default,,0,0,0,,[foghorn blaring]
+Dialogue: 0,0:19:16.28,0:19:18.20,Default,,0,0,0,,[engine whirring]
+Dialogue: 0,0:19:18.24,0:19:21.33,Default,,0,0,0,,[intense music]
+Dialogue: 0,0:19:35.63,0:19:37.34,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:37.38,0:19:39.42,Default,,0,0,0,,[tires screeching]
+Dialogue: 0,0:19:39.47,0:19:41.31,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:41.35,0:19:42.94,Default,,0,0,0,,bam
+Dialogue: 0,0:19:42.97,0:19:44.26,Default,,0,0,0,,thud
+Dialogue: 0,0:19:47.02,0:19:50.11,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:19:55.78,0:19:57.32,Default,,0,0,0,,crash
+Dialogue: 0,0:20:03.33,0:20:05.83,Default,,0,0,0,,[crashing]
+Dialogue: 0,0:20:14.01,0:20:16.10,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:20:18.26,0:20:20.18,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:20:20.22,0:20:22.31,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:20:24.47,0:20:27.35,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:20:27.39,0:20:30.48,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:20:39.45,0:20:41.58,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:20:43.33,0:20:46.13,Default,,0,0,0,,[indistinct chatter on radio]
+Dialogue: 0,0:20:50.71,0:20:52.80,Default,,0,0,0,,(Gordon)
+Dialogue: 0,0:20:52.84,0:20:55.63,Default,,0,0,0,,You and the Batman
+Dialogue: 0,0:20:55.67,0:20:57.80,Default,,0,0,0,,Yeah. What a collar.
+Dialogue: 0,0:20:57.84,0:20:59.18,Default,,0,0,0,,You didn't just bust 'em
+Dialogue: 0,0:20:59.22,0:21:01.10,Default,,0,0,0,,you put the whole gang
+Dialogue: 0,0:21:01.14,0:21:03.68,Default,,0,0,0,,What collar?
+Dialogue: 0,0:21:03.72,0:21:06.51,Default,,0,0,0,,This farce has gone
+Dialogue: 0,0:21:06.56,0:21:08.94,Default,,0,0,0,,We've nailed the suspects
+Dialogue: 0,0:21:08.98,0:21:11.19,Default,,0,0,0,,The investigation is closed.
+Dialogue: 0,0:21:11.23,0:21:13.73,Default,,0,0,0,,Officer Montoya
+Dialogue: 0,0:21:14.82,0:21:17.41,Default,,0,0,0,,The collar belongs
+Dialogue: 0,0:21:17.44,0:21:19.36,Default,,0,0,0,,It was a team effort.
+Dialogue: 0,0:21:20.20,0:21:22.66,Default,,0,0,0,,Gee, thanks, partner.
+Dialogue: 0,0:21:22.70,0:21:24.58,Default,,0,0,0,,[mumbles]
+Dialogue: 0,0:21:24.62,0:21:26.33,Default,,0,0,0,,What was that, Bullock?
+Dialogue: 0,0:21:27.91,0:21:30.50,Default,,0,0,0,,I said...
+Dialogue: 0,0:21:30.54,0:21:32.33,Default,,0,0,0,,...thanks a lot, Montoya.
+Dialogue: 0,0:21:32.37,0:21:34.50,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:21:39.97,0:21:42.51,Default,,0,0,0,,[theme music]
